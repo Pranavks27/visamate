@@ -1,0 +1,14 @@
+# Core RAG pipeline
+chromadb==0.5.3
+ollama==0.2.1
+pymupdf==1.24.5
+
+# Data handling
+pandas==2.2.2
+numpy==1.26.4
+
+# Evaluation & utilities
+tqdm==4.66.4
+python-dotenv==1.0.1
+fastapi==0.111.0
+uvicorn==0.30.1
